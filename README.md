@@ -3,7 +3,7 @@
 Analysis of 6,435 weekly sales records from 45 Walmart stores
 (February 2010 to October 2012), using Python, SQL and Power BI.
 
-![Dashboard](dashboard/Walmart_Sales_Dashboard.jpg)
+![Dashboard](dashboard/dashboard.jpg)
 
 ## Questions
 1. Do holiday weeks sell more than normal weeks?
